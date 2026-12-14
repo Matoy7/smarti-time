@@ -299,7 +299,7 @@
 }
 
 /* Flat rounded actions on mobile: no shadows on buttons (focus rings use outlines, unaffected). */
-.m-app :is(.btn, .icon-btn, .mr-new-absence, .mr-today) {
+.m-app :is(.btn, .icon-btn, .mr-new-absence) {
   box-shadow: none;
 }
 

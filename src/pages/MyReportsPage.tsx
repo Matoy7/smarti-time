@@ -1,7 +1,7 @@
 import { Fragment, useState } from 'react'
 import { useMyReports } from '@/hooks/useMyReports'
 import { navigate } from '@/lib/router'
-import { CalendarIcon, ChevronDownIcon, PlusIcon } from '@/components/icons'
+import { ChevronDownIcon, PlusIcon } from '@/components/icons'
 import { ApprovalBadge } from '@/components/team/ApprovalBadge'
 import { AbsenceTypeLabel, DayDetails, MonthNav, MonthlyApproval, SummaryCard, absenceDates, dayNote, dayTimes } from '@/components/myReports/parts'
 import { formatDate, formatDuration, weekdayLetter } from '@/lib/myReports'
@@ -28,9 +28,6 @@ export function MyReportsPage() {
 
       <div className="mr-toolbar">
         <MonthNav month={m.month} previous={m.previous} next={m.next} />
-        <button type="button" className="mr-today" onClick={m.toCurrent} disabled={m.isCurrent} aria-label="מעבר לחודש הנוכחי" title="החודש הנוכחי">
-          <CalendarIcon size={20} />
-        </button>
       </div>
 
       <div className="mr-stats">

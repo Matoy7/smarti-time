@@ -29,8 +29,7 @@
   font-weight: var(--font-weight-semibold);
 }
 
-.mr-month-btn,
-.mr-today {
+.mr-month-btn {
   display: grid;
   width: 40px;
   height: 40px;
@@ -43,28 +42,15 @@
   cursor: pointer;
 }
 
-.mr-month-btn:disabled,
-.mr-today:disabled {
+.mr-month-btn:disabled {
   cursor: default;
   opacity: 0.35;
 }
 
 @media (hover: hover) {
-  .mr-month-btn:hover:not(:disabled),
-  .mr-today:hover:not(:disabled) {
+  .mr-month-btn:hover:not(:disabled) {
     background: var(--color-surface-hover);
   }
-}
-
-/* Back to the current month: the calendar button at the end (left in RTL), as in the reference. */
-.mr-today {
-  position: absolute;
-  inset-inline-end: 0;
-  width: 48px;
-  height: 48px;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-surface);
 }
 
 /* ---- Summary cards ---- */
@@ -81,14 +67,10 @@
   justify-content: space-between;
   gap: var(--space-1-5);
   padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--color-tint-border);
+  /* Summary cards and the monthly approval: the standard card color, like the attendance card. */
+  border: 1px solid var(--color-card-border);
   border-radius: var(--radius-card);
-  background: var(--color-tint);
-}
-
-.mr-stat-green {
-  border-color: color-mix(in srgb, var(--color-success) 16%, var(--color-border));
-  background: var(--color-success-surface);
+  background: var(--color-card);
 }
 
 .mr-stat-copy {
