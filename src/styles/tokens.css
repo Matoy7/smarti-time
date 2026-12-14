@@ -76,7 +76,6 @@
   --color-sidebar-active: color-mix(in srgb, var(--palette-accent) 32%, var(--palette-ink)); /* selected nav item: warm orange-brown (cream text 7:1) */
   --color-primary-action: var(--palette-primary);
   --color-primary-action-hover: color-mix(in srgb, var(--palette-primary) 78%, #000);
-  --shadow-primary-action: 0 10px 24px -10px color-mix(in srgb, var(--palette-primary) 55%, transparent), 0 2px 6px -2px color-mix(in srgb, var(--palette-primary) 30%, transparent);
   --color-icon-tile-ink: var(--palette-ink); /* icon inside IconTile */
   --color-icon-tile-surface: var(--color-tint); /* IconTile badge */
   --color-accent: var(--palette-accent); /* selected-nav icon and indicator, logo */
@@ -179,6 +178,7 @@
   --punch-action-width: 320px; /* desktop punch / state action */
   --state-max-width: 400px; /* work stats and day summary column */
   --radius-button: var(--radius-lg);
+  --radius-card: var(--radius-button); /* cards round like the buttons */
   --icon-size-md: 20px;
   --icon-size-lg: 24px;
 
@@ -238,7 +238,6 @@
   --color-canvas: var(--dark-canvas);
   --color-canvas-desktop: var(--dark-canvas);
   --color-pin: var(--palette-accent);
-  --shadow-primary-action: 0 10px 24px -12px color-mix(in srgb, #000 60%, transparent);
   --color-surface: var(--dark-surface);
   --color-card: var(--dark-surface); /* cards keep the dark surface in the dark theme */
   --color-card-inset: var(--dark-surface-2);

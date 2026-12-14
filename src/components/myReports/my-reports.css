@@ -21,7 +21,6 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-surface);
-  box-shadow: var(--shadow-xs);
 }
 
 .mr-month-label {
@@ -66,7 +65,6 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-surface);
-  box-shadow: var(--shadow-xs);
 }
 
 /* ---- Summary cards ---- */
@@ -84,7 +82,7 @@
   gap: var(--space-1-5);
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--color-tint-border);
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-card);
   background: var(--color-tint);
 }
 
@@ -123,7 +121,7 @@
   gap: var(--space-1) var(--space-2);
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--color-card-border);
-  border-radius: var(--radius-xl); /* main frame */
+  border-radius: var(--radius-card);
   background: var(--color-card);
   box-shadow: var(--shadow-card);
 }
@@ -221,7 +219,7 @@
 .mr-card {
   overflow: hidden;
   border: 1px solid var(--color-card-border);
-  border-radius: var(--radius-xl); /* main frame */
+  border-radius: var(--radius-card);
   background: var(--color-card);
   box-shadow: var(--shadow-card);
 }
@@ -237,7 +235,6 @@
   /* Green action text; mixed with the text color so it stays readable in the dark theme too. */
   color: color-mix(in srgb, var(--color-primary-action) 70%, var(--color-text));
   background: var(--color-surface);
-  box-shadow: var(--shadow-xs);
   font-family: inherit;
   font-size: var(--text-label-size);
   font-weight: var(--font-weight-semibold);

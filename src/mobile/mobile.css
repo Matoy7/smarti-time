@@ -7,7 +7,6 @@
 .m-app {
   --color-primary-action: var(--color-primary-action-mobile);
   --color-primary-action-hover: var(--color-primary-action-hover-mobile);
-  --shadow-primary-action: none; /* mobile buttons are flat: no shadows (desktop keeps its own) */
   --color-link: var(--color-link-mobile);
   --color-link-underline: var(--color-link-underline-mobile);
 
@@ -349,7 +348,7 @@
   /* Tighter end padding: the 48px menu button carries its own touch area. */
   padding: var(--space-1) var(--space-1) var(--space-1) var(--space-2);
   border: 1px solid var(--color-card-border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-card);
   background: var(--color-card);
 }
 

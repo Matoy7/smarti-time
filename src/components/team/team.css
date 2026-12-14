@@ -59,7 +59,6 @@
   border-radius: var(--radius-md);
   color: var(--color-text);
   background: var(--color-surface);
-  box-shadow: var(--shadow-xs);
   font-family: inherit;
   font-size: var(--text-label-size);
   line-height: var(--text-label-line);
