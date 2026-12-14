@@ -108,15 +108,15 @@
   justify-content: center;
   gap: var(--space-1);
   padding: var(--space-1-5) var(--space-1);
-  border: 1px solid var(--color-border);
+  /* Not selected: green outline. Selected: filled green with white text (below). */
+  border: 1px solid var(--color-primary-action);
   border-radius: var(--radius-lg);
   color: var(--color-text);
   background: var(--color-surface);
   cursor: pointer;
   transition:
     background-color var(--duration-fast) var(--easing),
-    border-color var(--duration-fast) var(--easing),
-    box-shadow var(--duration-fast) var(--easing);
+    color var(--duration-fast) var(--easing);
 }
 
 .absence-mobile .absence-type {
@@ -145,15 +145,17 @@
 
 @media (hover: hover) {
   .absence-type:hover:not(.selected) {
-    border-color: color-mix(in srgb, var(--color-primary-action) 30%, var(--color-border));
     background: var(--color-surface-hover);
   }
 }
 
 .absence-type.selected {
-  border-color: var(--color-primary-action);
-  background: color-mix(in srgb, var(--color-primary-action) 9%, var(--color-surface));
-  box-shadow: 0 0 0 1px var(--color-primary-action);
+  color: var(--color-text-on-dark);
+  background: var(--color-primary-action);
+}
+
+.absence-type.selected .absence-type-icon {
+  color: inherit; /* white like the label (orange is < 3:1 on the dark theme's green) */
 }
 
 .absence-type.selected .absence-type-label {
