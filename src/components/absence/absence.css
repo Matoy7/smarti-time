@@ -108,15 +108,16 @@
   justify-content: center;
   gap: var(--space-1);
   padding: var(--space-1-5) var(--space-1);
-  /* Not selected: orange outline (the accent of the background's curves). Selected: filled green, white text (below). */
+  /* Not selected: light orange with an orange outline. Selected: solid orange, white label (below). */
   border: 1px solid var(--color-accent);
   border-radius: var(--radius-lg);
   color: var(--color-text);
-  background: var(--color-surface);
+  background: var(--color-accent-tint);
   cursor: pointer;
   transition:
-    background-color var(--duration-fast) var(--easing),
-    color var(--duration-fast) var(--easing);
+    background-color var(--duration-medium) var(--easing),
+    border-color var(--duration-medium) var(--easing),
+    color var(--duration-medium) var(--easing);
 }
 
 .absence-mobile .absence-type {
@@ -135,6 +136,7 @@
 .absence-type-icon {
   display: grid;
   color: var(--color-accent); /* orange accent icons */
+  transition: color var(--duration-medium) var(--easing);
 }
 
 .absence-type-label {
@@ -145,18 +147,18 @@
 
 @media (hover: hover) {
   .absence-type:hover:not(.selected) {
-    background: var(--color-surface-hover);
+    background: var(--color-accent-tint-hover);
   }
 }
 
 .absence-type.selected {
-  border-color: var(--color-primary-action);
+  border-color: var(--color-accent-strong);
   color: var(--color-text-on-dark);
-  background: var(--color-primary-action);
+  background: var(--color-accent-strong);
 }
 
 .absence-type.selected .absence-type-icon {
-  color: inherit; /* white like the label (orange is < 3:1 on the dark theme's green) */
+  color: inherit; /* white like the label */
 }
 
 .absence-type.selected .absence-type-label {

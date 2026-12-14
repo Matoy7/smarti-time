@@ -79,6 +79,9 @@
   --color-icon-tile-ink: var(--palette-ink); /* icon inside IconTile */
   --color-icon-tile-surface: var(--color-tint); /* IconTile badge */
   --color-accent: var(--palette-accent); /* selected-nav icon and indicator, logo */
+  --color-accent-tint: color-mix(in srgb, var(--palette-accent) 20%, var(--palette-surface)); /* light orange choice (absence types) */
+  --color-accent-tint-hover: color-mix(in srgb, var(--palette-accent) 30%, var(--palette-surface));
+  --color-accent-strong: color-mix(in srgb, var(--palette-accent) 64%, #000); /* selected orange: white label 4.6:1 */
   --color-brand-mark: var(--palette-accent);
   --color-badge: var(--palette-accent); /* nav notification circle */
 
@@ -239,6 +242,8 @@
   --color-canvas-desktop: var(--dark-canvas);
   --color-pin: var(--palette-accent);
   --color-surface: var(--dark-surface);
+  --color-accent-tint: color-mix(in srgb, var(--palette-accent) 16%, var(--dark-surface));
+  --color-accent-tint-hover: color-mix(in srgb, var(--palette-accent) 24%, var(--dark-surface));
   --color-card: var(--dark-surface); /* cards keep the dark surface in the dark theme */
   --color-card-inset: var(--dark-surface-2);
   --color-surface-subtle: var(--dark-surface-2);
