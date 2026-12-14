@@ -175,6 +175,11 @@
 }
 
 /* ---- Dates ---- */
+/* Date and notes fields: same light orange as an unselected absence type. */
+.absence-form .field-input {
+  background: var(--color-accent-tint);
+}
+
 .absence-dates {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
