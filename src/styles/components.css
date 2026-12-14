@@ -265,9 +265,9 @@
 .card {
   width: 100%;
   overflow: hidden;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-border);
   border-radius: var(--radius-xl);
-  background: var(--color-surface);
+  background: var(--color-card);
   box-shadow: var(--shadow-card);
 }
 
@@ -277,8 +277,8 @@
 
 .card-footer {
   padding: var(--space-2) var(--space-4);
-  border-top: 1px solid var(--color-border);
-  background: var(--color-surface-subtle);
+  border-top: 1px solid var(--color-card-border);
+  background: var(--color-card);
 }
 
 /* ---- Brand ---- */

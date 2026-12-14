@@ -54,6 +54,8 @@
   --palette-background: #f7f3ed; /* warm cream page */
   --palette-surface: #fffcf7; /* off-white cards */
   --palette-danger: #e5675b; /* errors and rejected reports only */
+  --palette-card: #f1f6ef; /* card surface: every card in the app */
+  --palette-card-border: #e2ebdd; /* card outline */
 
   /* Derived anchors */
   --palette-ink: color-mix(in srgb, var(--palette-primary) 70%, #000); /* text: deepest green (12:1 on cream) */
@@ -102,6 +104,10 @@
   --color-canvas-desktop: var(--palette-background); /* desktop page behind the cards */
   --color-pin: color-mix(in srgb, var(--palette-accent) 72%, #000); /* location pin, 3.3:1 on its tint */
   --color-surface: var(--palette-surface);
+  /* Cards: the global default for every card (shared .card and card-like panels). Use these, not --color-surface. */
+  --color-card: var(--palette-card);
+  --color-card-border: var(--palette-card-border);
+  --color-card-inset: var(--palette-card-border); /* bands and panels inside a card: table header rows, summaries */
   --color-surface-subtle: color-mix(in srgb, var(--palette-background) 35%, var(--palette-surface)); /* location section */
   --color-surface-hover: color-mix(in srgb, var(--palette-background) 55%, var(--palette-surface));
   --color-surface-raised: var(--palette-surface); /* bordered icon buttons */
@@ -233,12 +239,15 @@
   --color-pin: var(--palette-accent);
   --shadow-primary-action: 0 10px 24px -12px color-mix(in srgb, #000 60%, transparent);
   --color-surface: var(--dark-surface);
+  --color-card: var(--dark-surface); /* cards keep the dark surface in the dark theme */
+  --color-card-inset: var(--dark-surface-2);
   --color-surface-subtle: var(--dark-surface-2);
   --color-surface-hover: var(--dark-surface-3);
   --color-surface-raised: var(--dark-surface-3);
   --color-surface-selected: color-mix(in srgb, var(--palette-accent) 18%, var(--dark-surface));
   --color-overlay: color-mix(in srgb, #000 60%, transparent);
   --color-border: color-mix(in srgb, var(--palette-surface) 12%, var(--dark-surface));
+  --color-card-border: var(--color-border);
   --color-border-on-dark: color-mix(in srgb, #fff 9%, transparent);
   --color-focus: var(--palette-accent);
   --color-focus-gap: var(--dark-canvas);

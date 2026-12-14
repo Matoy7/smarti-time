@@ -172,7 +172,7 @@
 .team-table thead th {
   height: 48px;
   color: var(--color-text-tertiary);
-  background: var(--color-surface-subtle);
+  background: var(--color-card-inset);
   font-size: var(--text-caption-size);
   font-weight: var(--font-weight-medium);
 }

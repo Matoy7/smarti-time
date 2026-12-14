@@ -122,9 +122,9 @@
   align-items: center;
   gap: var(--space-1) var(--space-2);
   padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-border);
   border-radius: var(--radius-xl); /* main frame */
-  background: var(--color-surface);
+  background: var(--color-card);
   box-shadow: var(--shadow-card);
 }
 
@@ -220,9 +220,9 @@
 
 .mr-card {
   overflow: hidden;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-border);
   border-radius: var(--radius-xl); /* main frame */
-  background: var(--color-surface);
+  background: var(--color-card);
   box-shadow: var(--shadow-card);
 }
 
@@ -273,7 +273,7 @@
 .mr-table thead th {
   height: 44px;
   color: var(--color-text-secondary);
-  background: var(--color-surface-subtle);
+  background: var(--color-card-inset);
   font-weight: var(--font-weight-medium);
 }
 
