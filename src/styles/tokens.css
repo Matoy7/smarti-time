@@ -79,9 +79,16 @@
   --color-icon-tile-ink: var(--palette-ink); /* icon inside IconTile */
   --color-icon-tile-surface: var(--color-tint); /* IconTile badge */
   --color-accent: var(--palette-accent); /* selected-nav icon and indicator, logo */
-  --color-accent-tint: color-mix(in srgb, var(--palette-accent) 20%, var(--palette-surface)); /* light orange choice (absence types) */
-  --color-accent-tint-hover: color-mix(in srgb, var(--palette-accent) 30%, var(--palette-surface));
-  --color-accent-strong: color-mix(in srgb, var(--palette-accent) 64%, #000); /* selected orange: white label 4.6:1 */
+  /* Orange choice buttons (absence types) — sampled from the approved reference. */
+  --palette-choice-orange: #f57215; /* selected fill, unselected icons */
+  --palette-choice-tint: #feeee0; /* unselected fill */
+  --palette-choice-border: #fcab73; /* outline */
+  --color-accent-tint: var(--palette-choice-tint);
+  --color-accent-tint-hover: color-mix(in srgb, var(--palette-choice-orange) 8%, var(--palette-choice-tint));
+  --color-accent-strong: var(--palette-choice-orange);
+  --color-choice-icon: var(--palette-choice-orange);
+  --color-choice-border: var(--palette-choice-border);
+  --color-choice-on-selected: #ffffff;
   --color-brand-mark: var(--palette-accent);
   --color-badge: var(--palette-accent); /* nav notification circle */
 

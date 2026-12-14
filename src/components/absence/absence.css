@@ -109,7 +109,7 @@
   gap: var(--space-1);
   padding: var(--space-1-5) var(--space-1);
   /* Not selected: light orange with an orange outline. Selected: solid orange, white label (below). */
-  border: 1px solid var(--color-accent);
+  border: 1px solid var(--color-choice-border);
   border-radius: var(--radius-lg);
   color: var(--color-text);
   background: var(--color-accent-tint);
@@ -135,7 +135,7 @@
 
 .absence-type-icon {
   display: grid;
-  color: var(--color-accent); /* orange accent icons */
+  color: var(--color-choice-icon); /* orange icons */
   transition: color var(--duration-medium) var(--easing);
 }
 
@@ -153,7 +153,7 @@
 
 .absence-type.selected {
   border-color: var(--color-accent-strong);
-  color: var(--color-text-on-dark);
+  color: var(--color-choice-on-selected);
   background: var(--color-accent-strong);
 }
 
