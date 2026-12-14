@@ -653,7 +653,7 @@
 :root:not([data-theme='dark']) .m-app {
   position: relative;
   isolation: isolate;
-  background: #fcf5eb;
+  background: var(--color-canvas);
 }
 
 :root:not([data-theme='dark']) .m-app::before {

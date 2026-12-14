@@ -51,7 +51,8 @@
    */
   --palette-primary: #064e40; /* deep forest green: primary actions, active states, key UI */
   --palette-accent: #f4a340; /* warm orange: secondary actions, highlights, icons, selected nav */
-  --palette-background: #f7f3ed; /* warm cream page */
+  --palette-background: #f7f3ed; /* warm cream: base for light tints and the dark theme's text */
+  --palette-page: #ece3d3; /* page background (שיבולת): every screen, desktop and mobile */
   --palette-surface: #fffcf7; /* off-white cards */
   --palette-danger: #e5675b; /* errors and rejected reports only */
   --palette-card: #f1f6ef; /* card surface: every card in the app */
@@ -93,15 +94,15 @@
   /* Text (ink over surface; all ≥ 4.5:1 on surface, background and tints) */
   --color-text: var(--palette-ink);
   --color-text-secondary: color-mix(in srgb, var(--palette-ink) 78%, var(--palette-surface));
-  --color-text-tertiary: color-mix(in srgb, var(--palette-ink) 72%, var(--palette-surface));
+  --color-text-tertiary: color-mix(in srgb, var(--palette-ink) 76%, var(--palette-surface)); /* ≥ 4.5:1 on the שיבולת page too */
   --color-text-on-dark: var(--palette-surface);
   --color-text-on-dark-secondary: color-mix(in srgb, var(--palette-surface) 78%, var(--palette-ink));
   --color-text-on-dark-muted: color-mix(in srgb, var(--palette-surface) 66%, var(--palette-ink)); /* 4.7:1 on the green */
   --color-link: var(--palette-accent-ink);
 
   /* Surfaces & borders */
-  --color-canvas: var(--palette-background);
-  --color-canvas-desktop: var(--palette-background); /* desktop page behind the cards */
+  --color-canvas: var(--palette-page);
+  --color-canvas-desktop: var(--palette-page); /* desktop page behind the cards */
   --color-pin: color-mix(in srgb, var(--palette-accent) 72%, #000); /* location pin, 3.3:1 on its tint */
   --color-surface: var(--palette-surface);
   /* Cards: the global default for every card (shared .card and card-like panels). Use these, not --color-surface. */
