@@ -1,7 +1,7 @@
 import { APP_NAME } from '@/lib/app'
 
 /**
- * The סמארטי-טיים logo: a clock with speed lines, one stroke in the brand accent (--color-brand-mark,
+ * The טיים אאוט logo: a clock with speed lines, one stroke in the brand accent (--color-brand-mark,
  * orange). The same artwork is public/favicon.svg.
  */
 export function LogoMark({ className = '' }: { className?: string }) {

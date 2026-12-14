@@ -1,4 +1,4 @@
-# סמארטי-טיים
+# טיים אאוט
 
 (Repository: `smarti-attendance`; the package id stays `smartime`.)
 
@@ -12,7 +12,7 @@ repeat clicks are ignored, success shows a green banner at the top of the card (
 and a failed save shows a coral error banner and leaves the state unchanged.
 Viewports ≤ 760px render the mobile layout (`src/mobile/`: top bar, right-side drawer, persistent bottom
 navigation); wider viewports render the desktop layout. Both share the same clock-in state and design tokens.
-Navigation is one shared model (`src/lib/navigation.ts`): **איזור אישי** (דיווח נוכחות, דיווח היעדרות, הדיווחים שלי, הגדרות)
+Navigation is one shared model (`src/lib/navigation.ts`): **איזור אישי** (דיווח נוכחות, דיווח היעדרות, הדיווחים שלי)
 and **איזור מנהל** (דיווחי עובדים — shown only with the `org.attendance.manage` permission, see `src/lib/permissions.ts`).
 Desktop sidebar and mobile menu render it identically; the mobile bottom bar uses the same order and permission.
 Routing is hash-based (`src/lib/router.ts`): דיווח נוכחות and דיווחי עובדים have screens; the other items have no destination yet.

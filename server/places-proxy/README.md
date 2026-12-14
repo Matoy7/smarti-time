@@ -1,6 +1,6 @@
 # Places proxy
 
-Server-side proxy for the location search in סמארטי-טיים. The app (a static GitHub Pages site) cannot
+Server-side proxy for the location search in טיים אאוט. The app (a static GitHub Pages site) cannot
 hold a secret, so the Google Places API key lives here as a Worker secret; the browser only knows this
 proxy's public URL.
 

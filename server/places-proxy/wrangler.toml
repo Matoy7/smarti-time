@@ -1,4 +1,4 @@
-# Cloudflare Worker: address autocomplete proxy for סמארטי-טיים.
+# Cloudflare Worker: address autocomplete proxy for טיים אאוט.
 # Deploy:  cd server/places-proxy && npx wrangler deploy
 # Secret:  npx wrangler secret put GOOGLE_PLACES_API_KEY
 name = "smarti-time-places"

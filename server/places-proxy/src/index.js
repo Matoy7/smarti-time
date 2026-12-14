@@ -1,5 +1,5 @@
 /**
- * סמארטי-טיים places proxy (Cloudflare Worker).
+ * טיים אאוט places proxy (Cloudflare Worker).
  *
  * GET /autocomplete?input=<text>&session=<uuid>
  *   → { "suggestions": [{ "id": "<placeId>", "primary": "<main text>", "secondary": "<secondary text>" }] }

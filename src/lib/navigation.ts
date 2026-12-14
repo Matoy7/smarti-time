@@ -1,5 +1,5 @@
 import type { ComponentType } from 'react'
-import { CalendarIcon, ClockIcon, DocumentIcon, SettingsIcon, UsersIcon } from '@/components/icons'
+import { CalendarIcon, ClockIcon, DocumentIcon, UsersIcon } from '@/components/icons'
 import { hasPermission, type Permission } from './permissions'
 import { USER } from './profile'
 
@@ -7,7 +7,7 @@ import { USER } from './profile'
  * Main navigation, shared by the desktop sidebar, the mobile menu and the
  * mobile bottom bar. Ids are the destinations; lib/router.ts lists which have a screen.
  */
-export type NavId = 'attendance' | 'absences' | 'my-reports' | 'settings' | 'team-reports'
+export type NavId = 'attendance' | 'absences' | 'my-reports' | 'team-reports'
 
 export type NavItem = {
   id: NavId
@@ -33,7 +33,6 @@ export const NAV_SECTIONS: NavSection[] = [
       { id: 'attendance', label: 'דיווח נוכחות', shortLabel: 'נוכחות', Icon: ClockIcon },
       { id: 'absences', label: 'דיווח היעדרות', shortLabel: 'היעדרויות', Icon: CalendarIcon },
       { id: 'my-reports', label: 'הדיווחים שלי', Icon: DocumentIcon },
-      { id: 'settings', label: 'הגדרות', Icon: SettingsIcon },
     ],
   },
   {
@@ -44,7 +43,7 @@ export const NAV_SECTIONS: NavSection[] = [
   },
 ]
 
-/** Destinations available as bottom-bar tabs on mobile (settings lives in the menu). */
+/** Destinations available as bottom-bar tabs on mobile. */
 export const BOTTOM_BAR_IDS: NavId[] = ['attendance', 'absences', 'my-reports', 'team-reports']
 
 /** Sections the current user may see. */
