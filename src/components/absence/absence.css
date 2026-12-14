@@ -108,8 +108,8 @@
   justify-content: center;
   gap: var(--space-1);
   padding: var(--space-1-5) var(--space-1);
-  /* Not selected: green outline. Selected: filled green with white text (below). */
-  border: 1px solid var(--color-primary-action);
+  /* Not selected: orange outline (the accent of the background's curves). Selected: filled green, white text (below). */
+  border: 1px solid var(--color-accent);
   border-radius: var(--radius-lg);
   color: var(--color-text);
   background: var(--color-surface);
@@ -150,6 +150,7 @@
 }
 
 .absence-type.selected {
+  border-color: var(--color-primary-action);
   color: var(--color-text-on-dark);
   background: var(--color-primary-action);
 }
